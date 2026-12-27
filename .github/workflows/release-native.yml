@@ -46,7 +46,7 @@ jobs:
           echo "ASSET_PATH=app/build/native/nativeCompile/${ASSET_NAME}" >> $GITHUB_ENV
 
       - name: Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         if: startsWith(github.ref, 'refs/tags/')
         with:
           files: ${{ env.ASSET_PATH }}
